@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 1 Student Reference Guide</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(45deg, #FF6B6B, #4ECDC4);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .agency-badge {
+            background: #FFD700;
+            color: #000;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            margin: 10px;
+            display: inline-block;
+        }
+        .section {
+            padding: 25px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        .station {
+            background: linear-gradient(135deg, #E3F2FD, #BBDEFB);
+            border: 3px solid #2196F3;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        .station-number {
+            background: #2196F3;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-right: 15px;
+        }
+        .timer {
+            background: #FF5722;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            float: right;
+        }
+        .deliverable {
+            background: #FFF3E0;
+            border: 2px solid #FF9800;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+        .key-terms {
+            background: #F3E5F5;
+            border: 2px solid #9C27B0;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+        .term-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .term {
+            background: #E1BEE7;
+            padding: 8px 12px;
+            border-radius: 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        .pro-tip {
+            background: #E8F5E8;
+            border: 2px dashed #4CAF50;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+        .checklist {
+            background: #FFF9C4;
+            border: 2px solid #FBC02D;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+        .example {
+            background: #E0F2F1;
+            border-left: 5px solid #009688;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        .worksheet {
+            background: #F8F9FA;
+            border: 2px solid #6C757D;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        .fill-in {
+            border-bottom: 2px solid #2196F3;
+            min-width: 200px;
+            display: inline-block;
+            margin: 0 10px;
+        }
+        ul, ol {
+            margin: 10px 0;
+            padding-left: 25px;
+        }
+        li {
+            margin: 5px 0;
+        }
+        .presentation-tips {
+            background: linear-gradient(135deg, #FCE4EC, #F8BBD9);
+            border: 3px solid #E91E63;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎨 DESIGN AGENCY KICKOFF</h1>
+            <h2>Day 1: Client Strategy Session</h2>
+            <div class="agency-badge">You Are Now: Professional Designers</div>
+            <p><em>Today you're planning like the pros - no software needed, just smart thinking!</em></p>
+        </div>
+
+        <div class="section">
+            <h2>🏢 YOUR DESIGN AGENCY</h2>
+            <p>Congratulations! You've just been hired at one of these top design agencies:</p>
+            <ul>
+                <li><strong>Team 1:</strong> Pixel Perfect Studios</li>
+                <li><strong>Team 2:</strong> Creative Chaos Co.</li>
+                <li><strong>Team 3:</strong> Digital Dynamos</li>
+                <li><strong>Team 4:</strong> Visual Velocity</li>
+                <li><strong>Team 5:</strong> Design Domination Inc.</li>
+            </ul>
+
+            <div class="pro-tip">
+                <strong>💡 Real Talk:</strong> Professional designers spend 80% of their time PLANNING and only 20% actually making graphics. Today is all about the planning that makes you valuable!
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📋 TODAY'S MISSION</h2>
+            <p>Your agency just landed a new client! Your job is to create a complete strategy presentation that shows you understand:</p>
+            <ul>
+                <li>WHO your client's audience is</li>
+                <li>HOW to communicate with clients professionally</li>
+                <li>WHAT legal rules you must follow</li>
+                <li>WHICH technical decisions to make</li>
+            </ul>
+
+            <div class="example">
+                <strong>What you're creating today:</strong> A professional presentation (like a business pitch) that you could actually present to a real client. No Photoshop required - just research, planning, and smart thinking!
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🎯 STATION CHALLENGES</h2>
+
+            <div class="station">
+                <div class="station-number">1</div>
+                <strong>TARGET AUDIENCE DETECTIVE</strong>
+                <div class="timer">15 MIN</div>
+                <div style="clear: both;"></div>
+                
+                <p>Create a detailed profile of WHO will see your client's designs.</p>
+
+                <div class="worksheet">
+                    <h4>📝 AUDIENCE PERSONA WORKSHEET</h4>
+                    <p><strong>Target Person Name:</strong> <span class="fill-in"></span></p>
+                    <p><strong>Age:</strong> <span class="fill-in"></span> <strong>Job:</strong> <span class="fill-in"></span></p>
+                    <p><strong>Where do they see designs?</strong> (phone/computer/billboards/print)</p>
+                    <span class="fill-in"></span>
+                    <p><strong>When are they looking at designs?</strong> (rushing to work/relaxing at home/shopping)</p>
+                    <span class="fill-in"></span>
+                    <p><strong>What are their biggest problems?</strong></p>
+                    <span class="fill-in"></span>
+                    <p><strong>Accessibility needs?</strong> (color blindness/motor difficulties/vision issues)</p>
+                    <span class="fill-in"></span>
+                </div>
+
+                <div class="deliverable">
+                    <strong>🎯 DELIVERABLE:</strong> One-page audience persona that your team can present
+                </div>
+            </div>
+
+            <div class="station">
+                <div class="station-number">2</div>
+                <strong>CLIENT COMMUNICATION STRATEGY</strong>
+                <div class="timer">15 MIN</div>
+                <div style="clear: both;"></div>
+                
+                <p>Plan how you'll work with your client and present your ideas.</p>
+
+                <div class="worksheet">
+                    <h4>📝 COMMUNICATION PLAN</h4>
+                    <p><strong>What will you show the client first?</strong></p>
+                    <ul>
+                        <li>☐ Hand sketches of ideas</li>
+                        <li>☐ Mood board of colors/feelings</li>
+                        <li>☐ Examples of similar designs</li>
+                        <li>☐ Other: <span class="fill-in"></span></li>
+                    </ul>
+                    
+                    <p><strong>How many design options will you present?</strong> <span class="fill-in"></span></p>
+                    <p><strong>What if the client asks for changes?</strong></p>
+                    <span class="fill-in"></span>
+                    <p><strong>What if they want extra work not in the original plan?</strong></p>
+                    <span class="fill-in"></span>
+                </div>
+
+                <div class="deliverable">
+                    <strong>🎯 DELIVERABLE:</strong> Professional communication plan
+                </div>
+            </div>
+
+            <div class="station">
+                <div class="station-number">3</div>
+                <strong>COPYRIGHT & LEGAL COMPLIANCE</strong>
+                <div class="timer">20 MIN</div>
+                <div style="clear: both;"></div>
+                
+                <p>Research and find legally safe images for your client's project.</p>
+
+                <div class="pro-tip">
+                    <strong>🚨 Remember:</strong> Using the wrong image can cost $150,000 in lawsuits! When in doubt, don't use it.
+                </div>
+
+                <div class="worksheet">
+                    <h4>📝 LEGAL IMAGE RESEARCH</h4>
+                    <p><strong>Safe websites to find images:</strong></p>
+                    <ul>
+                        <li>Unsplash.com (free, check each image license)</li>
+                        <li>Pexels.com (mostly free, read fine print)</li>
+                        <li>Adobe Stock (costs money but legally protected)</li>
+                        <li>Creative Commons search (free but needs attribution)</li>
+                    </ul>
+                    
+                    <p><strong>Images you found for this project:</strong></p>
+                    <p>Image 1: <span class="fill-in"></span></p>
+                    <p>Website: <span class="fill-in"></span> License: <span class="fill-in"></span></p>
+                    <p>Image 2: <span class="fill-in"></span></p>
+                    <p>Website: <span class="fill-in"></span> License: <span class="fill-in"></span></p>
+                    
+                    <p><strong>Do any images have recognizable people?</strong> ☐ Yes ☐ No</p>
+                    <p><strong>If yes, do you have model releases?</strong> ☐ Yes ☐ No ☐ N/A</p>
+                </div>
+
+                <div class="deliverable">
+                    <strong>🎯 DELIVERABLE:</strong> Legal compliance checklist with image sources
+                </div>
+            </div>
+
+            <div class="station">
+                <div class="station-number">4</div>
+                <strong>TECHNICAL SPECIFICATIONS</strong>
+                <div class="timer">10 MIN</div>
+                <div style="clear: both;"></div>
+                
+                <p>Make the technical decisions that will guide your design work.</p>
+
+                <div class="worksheet">
+                    <h4>📝 TECHNICAL DECISIONS</h4>
+                    <p><strong>Will this be seen on screens or printed?</strong></p>
+                    <ul>
+                        <li>☐ Screens (website, social media, phone) → Use RGB color</li>
+                        <li>☐ Printed (brochures, posters, business cards) → Use CMYK color</li>
+                        <li>☐ Both → Plan for both color modes</li>
+                    </ul>
+                    
+                    <p><strong>What resolution do you need?</strong></p>
+                    <ul>
+                        <li>☐ 72 DPI (for screens/web)</li>
+                        <li>☐ 300 DPI (for printing)</li>
+                        <li>☐ Both (different versions)</li>
+                    </ul>
+                    
+                    <p><strong>What file formats will you deliver?</strong></p>
+                    <ul>
+                        <li>☐ JPEG (for photos)</li>
+                        <li>☐ PNG (for graphics with transparency)</li>
+                        <li>☐ PDF (for documents that need to print perfectly)</li>
+                        <li>☐ Other: <span class="fill-in"></span></li>
+                    </ul>
+                </div>
+
+                <div class="deliverable">
+                    <strong>🎯 DELIVERABLE:</strong> Technical specifications document
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🎤 FINAL PRESENTATION</h2>
+            
+            <div class="presentation-tips">
+                <h3>📊 YOUR 2-MINUTE AGENCY PITCH</h3>
+                <p>Present your strategy like you're trying to win a $10,000 contract! Include:</p>
+                <ol>
+                    <li><strong>WHO</strong> your target audience is and why</li>
+                    <li><strong>HOW</strong> you'll communicate with the client</li>
+                    <li><strong>WHAT</strong> legal steps you've taken</li>
+                    <li><strong>WHICH</strong> technical decisions you made and why</li>
+                </ol>
+            </div>
+
+            <div class="checklist">
+                <h4>✅ PRESENTATION CHECKLIST:</h4>
+                <ul>
+                    <li>☐ Speak clearly and confidently</li>
+                    <li>☐ Make eye contact with your "client" (teacher)</li>
+                    <li>☐ Explain your reasoning, not just your decisions</li>
+                    <li>☐ Stay within the 2-minute time limit</li>
+                    <li>☐ Be ready to answer questions</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📚 KEY TERMS REFERENCE</h2>
+            
+            <div class="key-terms">
+                <h3>🎯 AUDIENCE & PURPOSE</h3>
+                <div class="term-grid">
+                    <div class="term">Target Audience</div>
+                    <div class="term">Demographics</div>
+                    <div class="term">User Experience (UX)</div>
+                    <div class="term">Accessibility</div>
+                </div>
+            </div>
+
+            <div class="key-terms">
+                <h3>💬 CLIENT COMMUNICATION</h3>
+                <div class="term-grid">
+                    <div class="term">Wireframes</div>
+                    <div class="term">Mockups</div>
+                    <div class="term">Iterations</div>
+                    <div class="term">Feedback Loop</div>
+                    <div class="term">Scope Creep</div>
+                </div>
+            </div>
+
+            <div class="key-terms">
+                <h3>⚖️ LEGAL & COPYRIGHT</h3>
+                <div class="term-grid">
+                    <div class="term">Copyright</div>
+                    <div class="term">Creative Commons</div>
+                    <div class="term">Public Domain</div>
+                    <div class="term">Model Release</div>
+                    <div class="term">Commercial Use</div>
+                    <div class="term">Fair Use</div>
+                </div>
+            </div>
+
+            <div class="key-terms">
+                <h3>🖥️ TECHNICAL TERMS</h3>
+                <div class="term-grid">
+                    <div class="term">RGB (screens)</div>
+                    <div class="term">CMYK (printing)</div>
+                    <div class="term">Resolution</div>
+                    <div class="term">DPI</div>
+                    <div class="term">Pixel</div>
+                    <div class="term">Vector</div>
+                    <div class="term">Raster/Bitmap</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🏆 SUCCESS CRITERIA</h2>
+            <p>You'll be evaluated on:</p>
+            <ul>
+                <li><strong>Professional Thinking:</strong> Do you understand your audience and make smart decisions?</li>
+                <li><strong>Legal Awareness:</strong> Do you know how to avoid copyright problems?</li>
+                <li><strong>Technical Knowledge:</strong> Do you understand the basics of digital design?</li>
+                <li><strong>Communication Skills:</strong> Can you present your ideas clearly and professionally?</li>
+            </ul>
+
+            <div class="pro-tip">
+                <strong>🎯 Remember:</strong> This is exactly what professional designers do before they ever open Photoshop. You're learning the thinking that makes great designers, not just pretty pictures!
+            </div>
+        </div>
+    </div>
+</body>
+</html>
